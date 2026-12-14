@@ -177,6 +177,8 @@ See [issue #5](https://github.com/dmothornton/Diamond-Brew-Coffee-Extraction-Met
 
 ### Cross-variable sensitivity screening
 
+See [Immersion Model](IMMERSION-MODEL.md) for November–December hypotheses about finite solvent, successive extraction, reduced coupling to packed-bed flow, and internal mixing. These are proposed explanations, not demonstrations of equilibrium, selectivity, or improved repeatability.
+
 Estimate effects separately on recovered solids, sensory quality, clarification burden, and repeatability. Candidate factors are extraction-water composition, water mass/brew ratio, grind size, hold time, measured heat-up history, and roast level. No ranking is established. Use practical predefined factor ranges, randomized production runs and independent-day replication; record geometry, cooling, filtration, and coffee lot. Treat heat-up duration as a measured thermal-history variable rather than interchangeable with hold time.
 
 Screen main effects with a feasible planned design, then test plausible interactions such as water amount × grind and roast × hold. A screening ranking is conditional on chosen ranges, coffee, and outcome; do not infer a universal hierarchy from a single comparison.
@@ -186,6 +188,20 @@ Screen main effects with a feasible planned design, then test plausible interact
 The October 30 steam-wand preference is a hypothesis-generating observation. Split a homogeneous concentrate into untreated, gently heated, gently heated plus matched-water, and steam-treated conditions where feasible. Match final serving temperature and elapsed time; weigh samples before and after treatment and document evaporation as well as condensate. Record temperature–time history, foam and aeration, final mass, and tasting delay.
 
 Use randomized blinded evaluation and independent-day replication. Separate dilution effects from heating effects before attributing preference to chemical transformation; imperfect aeration or thermal-history matching must remain explicit limitations. These are service experiments, not defining extraction steps or validated preservation processes.
+
+#### Non-steam Diamond Shot preparation — December 12 question
+
+Extend the comparison to a hand frother and, only with suitable food-contact equipment within its rated limits, a mechanical mixer or narrow-passage treatment. These are candidate treatments, not equivalent emulsification methods or device-building instructions. Do not improvise a pressurized nozzle apparatus.
+
+Use aliquots from one homogeneous batch, with untreated and steam references. Compare final mass, measured strength where possible, serving temperature, and tasting delay; record the full heating history and any residual mismatch. Where feasible, include gentle-heating and water-addition controls. Mechanical mixing, gas incorporation, steam condensate, evaporation, and heat are competing explanations for texture and preference.
+
+Measure foam volume and decay, separation over a predefined interval, sensory body/texture, aroma and preference under randomized codes, and preparation plus cleaning time. Foam or perceived creaminess alone does not establish an oil-in-water emulsion; a mechanistic emulsification claim requires suitable droplet/phase characterization. Repeat across independent batches before adopting a service recommendation.
+
+### Equipment changes and variety at scale
+
+A grinder change requires a new baseline, not just the same named grind category. Record verified machine and burr identity/condition, cleaning procedure and food-contact suitability, reassembly/calibration, setting, a repeatable particle-distribution proxy, retention, grounds heating, and throughput. Then compare filtration burden, recovery, and blinded sensory outcomes at controlled final strength. If the old grinder has failed, use traceable historical records or a suitable working comparator and disclose the weaker comparison; do not run failed equipment to create a control.
+
+Larger canners, multiple cycles, and a planned three- to fourfold increase in coffee variety do not establish capacity. Measure both conforming liters at a defined strength and distinct coffees completed per shift. Include setup, labeling, changeover, transfers, cleaning, active person-minutes, elapsed time, reject/rework losses, and equipment availability. Record container position and shared-cycle effects. Qualify each approved replacement configuration with actual product-temperature history before treating runs as comparable; retain the [safety boundaries](../docs/SAFETY.md).
 
 ## Deferred or externally supported research
 

@@ -30,6 +30,7 @@
 - Burr set/condition:
 - Grind setting:
 - Particle-size notes:
+- Grinder-change baseline: prior/current machine and burr identity, cleaning procedure, reassembly/calibration, particle-distribution proxy, retention, grounds temperature, throughput, and unavailable comparator:
 
 ## Extraction water
 
@@ -80,6 +81,14 @@ Keep planned values and observations in separate fields. Formula-derived targets
 - Cooling method and time:
 - Deviations:
 
+## Optional immersion and successive-extraction comparison
+
+- Competing finite-solvent, concentration, mixing, and thermal-transformation predictions:
+- Actual versus inferred mixing; sensor/measurement method and time/position coverage:
+- Extraction-stage IDs, original coffee mass, retained wet grounds, and previous-stage conditions:
+- Added water, liquid carryover estimate/method, recovered mass, and loss at each stage:
+- Same-strength tasting and qualified analyte measurements; uncertainty and normalization basis:
+
 ## Separation
 
 - Feed condition (whole slurry, decanted liquid, or controlled precoat):
@@ -128,6 +137,8 @@ Keep planned values and observations in separate fields. Formula-derived targets
 - Final usable concentrate mass/volume and acceptance criteria:
 - Hands-on person-minutes per usable liter:
 - Strength or standardized-serving basis for comparisons:
+- Distinct coffees completed per shift, setup/changeover/labeling time, and reject/rework loss:
+- Press configuration/review, load measurement method, travel, mounting, and reset time:
 - Gravity/pressed/recombined fraction sample IDs and sensory results:
 - Sediment observation intervals, storage, and results:
 - Fouling, interruptions, reuse, and consumables:
@@ -141,6 +152,9 @@ Keep planned values and observations in separate fields. Formula-derived targets
 - Added water/estimated condensate, measurement method, and evaporation:
 - Matched-water control and final-mass/strength matching:
 - Aeration method, foam volume/stability, and mixing:
+- Steam/frother/mechanical treatment identity and rated operating limits, if applicable:
+- Foam decay and phase separation at predefined times; droplet/phase characterization if claiming emulsification:
+- Preparation and cleaning active time:
 - Time from treatment to tasting and service temperature:
 - Remaining thermal, dilution, and aeration confounds:
 
