@@ -30,6 +30,14 @@ Dave's excavation/conveyor analogy prompted exploration of solids handling and m
 
 A concept may serve one stage rather than replace the entire filtration sequence. Start with the measured bottleneck and the simplest feasible comparison; equipment development is not itself evidence of process improvement.
 
+## Compact press redesign — December development proposal
+
+Dave identified compactness, mounting, and easier reset as press-redesign goals. Candidates include a laboratory scissor lift/jack and an aluminum-profile frame around the existing bottle jack. These are concepts, not approved press designs or evidence of adequate load capacity. A lift's load rating does not by itself establish suitability for pressing or food production.
+
+For any suitably reviewed candidate, compare the current recovery procedure using equivalent slurry, cloth, feed temperature, cake geometry, and measured input. Record applied load or pressure only with a suitable measurement method; handle travel or jack ratings are not measurements of coffee-cake pressure. Keep gravity, pressed, and recombined fractions separate for recovery and matched-strength sensory assessment.
+
+Include setup/reset, mounting, discharge, cleaning, retained liquid, fines passage, operator time, and structural/food-contact suitability in the comparison. No labor saving, yield improvement, or faster total cycle is established until those outcomes are measured. See the measurement plan below and [Safety](../docs/SAFETY.md).
+
 ## Connected-chamber concept — October 15 development proposal
 
 The proposed arrangement keeps two chambers connected throughout brewing: slurry occupies the lower chamber and an initially empty chamber sits above it, with a filter medium between them. After brewing, the conceptual assembly is inverted so extract can pass into the receiving chamber, potentially assisted by a controlled pressure differential. This describes a research concept, not construction or operating instructions.

@@ -106,6 +106,8 @@ No direct source in the initial review establishes the mechanism in concentrated
 
 ## Competing explanations
 
+The November–December [immersion and finite-solvent model](../research/IMMERSION-MODEL.md) develops additional competing explanations and discriminating tests. It separates reported successive-extraction/mouthfeel observations from unmeasured selectivity, equilibrium, sustained convection, and reduced-variability claims. It is a research extension, not a new validated mechanism.
+
 Several outcomes attributed to the combined method may be explained more simply:
 
 - the very fine grind may account for most of the extraction speed;

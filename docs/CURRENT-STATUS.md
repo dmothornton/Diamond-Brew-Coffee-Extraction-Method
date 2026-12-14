@@ -1,6 +1,6 @@
-# Current Status — November 1, 2026
+# Current Status — December 13, 2026
 
-Research evidence cutoff for this update: October 31, 2026. This update consolidates the October 19–25 and October 26–November 1 reviews; it does not imply new laboratory results. Operational event details require separate verification against the latest owner-approved plan.
+Research review cutoff: December 13, 2026, America/Los_Angeles. Earlier checkpoints below retain their original dates. New entries distinguish owner-reported development observations from hypotheses and proposed tests; no new controlled laboratory findings are supplied. Operational details require separate verification against the latest owner-approved plan.
 
 Diamond Brew has advanced from a compact concept description into an actively used and researched coffee brewing methodology. Sweet Caffeine uses live beverage service to highlight the method, while retail, wholesale, and collaborative formats provide additional contexts for evaluating it.
 
@@ -47,6 +47,18 @@ Public documentation will focus on the scientific model, observations, method de
 4. Compare clarification sequences using recovery, turbidity, and sensory outcomes.
 5. Separate refrigerated quality-life testing from microbial shelf-life validation.
 6. Develop a traceable batch and sample-naming system.
+
+## November–December research checkpoint
+
+- A November 16 Pacific-time report described muted bitterness in a second extraction and espresso-like shot mouthfeel. These are informal sensory observations, without matched-strength blinded replication or measured selectivity.
+- Immersion decoupling, finite-solvent extraction, and dynamic internal mixing are working models. Their competing explanations and proposed tests are in [Immersion Model](../research/IMMERSION-MODEL.md); neither equilibrium nor sustained convection has been established.
+- Compact press redesign is under consideration. A laboratory lift or an aluminum-profile frame around a bottle jack is a candidate concept, without demonstrated recovery, labor, structural, or cleaning performance; see [P6](../research/P6-FILTRATION-AND-SCALING.md).
+- December 12 non-steam shot preparation is a research question. Frothers and narrow-passage treatment have no completed controlled comparison in the reviewed records; texture or foam alone does not establish emulsification.
+- Grinder replacement and increased coffee variety require new equipment baselines and changeover measurements. Cleaning progress, replacement orders, and a planned three- to fourfold increase in variety do not establish grind equivalence, commissioning, or production capacity.
+- Recorded output is distinct from weighed input, usable inventory, and extraction yield. Formula-derived inputs and blank final-output cells cannot establish efficiency; unknown output is not zero. A logged ratio is not adoption of a new method standard.
+- No newer Orchard analytical findings were located. The last documented interruption is October 22; current laboratory availability remains unconfirmed. No new caffeine, selectivity, or shelf-life result is established.
+
+The nominal 121 °C extraction criterion, public starting-ratio regions, developmental hold range, and existing method and safety boundaries remain unchanged. The [roadmap](../research/RESEARCH-ROADMAP.md) and [experiment template](../experiments/EXPERIMENT-TEMPLATE.md) describe proposed controls, not completed validation.
 
 ## October research checkpoint
 

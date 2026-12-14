@@ -2,6 +2,15 @@
 
 All notable public documentation changes to the Diamond Brew method will be recorded here.
 
+## December 13, 2026 — Immersion hypotheses, equipment baselines, and shot treatment
+
+- recorded informal successive-extraction and mouthfeel observations separately from unmeasured selectivity, caffeine, and yield claims;
+- added competing finite-solvent, concentration, mixing, and thermal-transformation models with discriminating tests;
+- extended service-treatment research to non-steam candidates, distinguishing foam/texture from demonstrated emulsification;
+- added compact-press comparisons, grinder-change baselines, and capacity measures that include coffee variety and changeover work;
+- extended experiment fields and documented the damaged-canner/replacement-equipment boundary;
+- refreshed current status and evidence limits without claiming new laboratory results or changing the public method envelope.
+
 ## November 12, 2026 — Research controls and experimental applications
 
 - extended P2/P8 to separate extraction ratio, serving dilution, matched-strength sensory outcomes, and conforming output;

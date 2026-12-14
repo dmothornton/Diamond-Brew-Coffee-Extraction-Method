@@ -13,6 +13,8 @@ Diamond Brew uses equipment capable of producing severe burns, vessel rupture, o
 
 This repository does not supersede equipment manuals, workplace requirements, or professional training.
 
+A December development report described a canner that ran dry and warped. Remove a damaged or warped unit from pressure service and follow the specific manufacturer's water-charge, heat-control, inspection, and replacement instructions. Replacement equipment and changed fill configurations require a new operating baseline; purchase or delivery does not establish commissioning or process equivalence.
+
 ## Food-contact suitability
 
 Equipment marketed for laboratory, medical, industrial, or sterilization use is not automatically suitable or approved for food production. Food-contact materials, cleanability, chemical compatibility, drainage, and regulatory acceptance must be evaluated for the actual jurisdiction and use.

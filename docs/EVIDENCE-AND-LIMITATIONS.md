@@ -61,6 +61,18 @@ These are development reports, not controlled validation. Private correspondence
 
 Steam treatment does not establish a heat-driven chemical improvement. Dilution, gas incorporation, temperature at tasting, volatile loss, or expectation may explain preference. Color gradients alone do not prove dissolved-solute fractionation. No observation here changes the canonical method or validates shelf life.
 
+## November–December review additions
+
+| Report or claim | Classification | Confidence and limits | Next test |
+| --- | --- | --- | --- |
+| November 16 Pacific-time report: muted second-extraction bitterness and espresso-like shot mouthfeel | Informal operator sensory observation | Moderate confidence in the reported experience; low confidence in generalization or causal attribution | Traceable successive fractions, carryover accounting, calibrated measurements, blinded matched-strength tasting |
+| Immersion decoupling, finite-solvent selectivity, and sustained internal mixing | Working hypotheses | Low direct evidence; no measured selectivity, equilibrium, or sustained-convection result | Compare the competing models in [Immersion Model](../research/IMMERSION-MODEL.md) |
+| Compact press, grinder change, and expanded coffee variety improve production | Engineering goals, not established gains | No verified comparison of conforming output, repeatability, or total labor supplied | Establish equipment baselines and measure changeover/cleaning as well as recovery |
+| December 12: non-steam shot preparation could reproduce preferred texture | Owner research question | No completed controlled comparison in reviewed records; foam and texture do not establish emulsification | Matched-mass/strength/temperature service-treatment comparisons and suitable characterization |
+| Operational outputs or formula-derived inputs establish extraction yield | Unsupported inference | Volume is not dissolved-solids yield; calculated targets are not actual weighed inputs | Resolve input provenance, duplicates, blanks, retained liquid, and clarification losses before aggregation |
+
+The roughly 10% historical extraction-yield estimate remains preliminary; it is not upgraded by later sensory reports or serving counts. Low bitterness cannot establish low caffeine. No newer Orchard analytical result was located; do not infer that the laboratory remains closed today from its October interruption. See the [roadmap](../research/RESEARCH-ROADMAP.md) for proposed measurements.
+
 ## Filtration scope
 
 June 2025 development reports describe reduced residual fines after secondary paper filtration, while remaining sediment and an outstanding muslin-only taste comparison limit the conclusion. Paper filtration is a practical clarification option, not an established sensory improvement or defining method requirement.
